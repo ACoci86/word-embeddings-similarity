@@ -1,0 +1,27 @@
+# Compiled output
+*.class
+out/
+bin/
+build/
+
+# Packaged jars (attach to a GitHub Release instead of committing)
+*.jar
+
+# Generated Javadoc
+doc/
+
+# GloVe embeddings and result/output text files (not redistributed)
+glove*
+*.txt
+
+# IDE / editor
+.idea/
+.vscode/
+*.iml
+.classpath
+.project
+.settings/
+
+# OS
+.DS_Store
+Thumbs.db
